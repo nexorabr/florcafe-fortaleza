@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Flôr do Café Confeitaria | Fortaleza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--lar:#b93a0b;--lar2:#e0601f;--ver:#1c4631;--ver2:#2c6046;--cre:#fff6e8;--cac:#2b1810;--ouro:#f3c55c}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--cre);color:var(--cac);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Libre Caslon Display',serif;font-weight:400;line-height:1.05}
+.w{padding:0 22px;max-width:1180px;margin:0 auto}
+section{padding:72px 0}
+.rot{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;display:block}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--ouro);color:var(--cac);font-weight:800;text-decoration:none;border:2px solid var(--cac);border-radius:4px;box-shadow:4px 4px 0 var(--cac)}
+.bt.ver{background:var(--ver);color:var(--cre);border-color:var(--ver);box-shadow:4px 4px 0 var(--lar)}
+header.top{position:sticky;top:0;z-index:20;background:var(--ver);color:var(--cre);display:flex;justify-content:space-between;align-items:center;padding:10px 22px}
+header.top b{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:22px}
+header.top .bt{min-height:40px;padding:0 16px;font-size:15px;box-shadow:none}
+.hero{background:var(--lar);color:var(--cre);padding:0}
+.hero .ft img{width:100%;aspect-ratio:3/2.4;object-fit:cover}
+.hero .tx{padding:38px 22px 56px}
+.hero h1{font-size:clamp(42px,12vw,84px);margin-bottom:18px}
+.hero p{font-size:19px;max-width:32em;margin-bottom:28px;color:#ffe9d2}
+.faixa{background:var(--ver);color:var(--cre);padding:30px 0;text-align:center}
+.faixa .w{display:flex;flex-direction:column;gap:6px;align-items:center}
+.faixa b{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:60px;line-height:1;color:var(--ouro)}
+.faixa span{font-size:16px}
+.vit{background:var(--cre)}.vit .rot{color:var(--lar)}
+.vit h2{font-size:clamp(36px,9vw,60px);margin-bottom:12px}.vit .sub{margin-bottom:36px;max-width:30em}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border:2px solid var(--ver);box-shadow:8px 8px 0 var(--ver);display:flex;flex-direction:column}
+.card .ph{overflow:hidden}.card img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.card .tx{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.card .n{font-weight:800;color:var(--lar);font-size:14px;letter-spacing:.1em}.card h3{font-size:34px}.card p{max-width:30em}
+.casa{background:var(--ver);color:var(--cre)}.casa .rot{color:var(--ouro)}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.casa img{width:100%;aspect-ratio:3/4;object-fit:cover;border:3px solid var(--ouro)}
+.casa h2{font-size:clamp(36px,9vw,58px);margin-bottom:16px}.casa p{margin-bottom:14px;color:#e6efe6}
+.frase{background:var(--lar2);color:#1d0d06;padding:84px 0}
+.frase p{font-family:'Libre Caslon Display',serif;font-size:clamp(34px,8.6vw,64px);line-height:1.12;max-width:20em}
+.gal{background:var(--cre)}.gal .rot{color:var(--lar)}.gal h2{font-size:clamp(36px,9vw,58px);margin-bottom:30px}
+.gg{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.gg figure{border:2px solid var(--cac)}.gg img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ped{background:var(--ouro)}.ped h2{font-size:clamp(36px,9vw,58px);margin-bottom:10px}
+form{margin-top:26px;background:var(--cre);border:2px solid var(--cac);padding:24px 20px;box-shadow:8px 8px 0 var(--cac)}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:20px}
+legend{font-weight:800;margin-bottom:12px;font-size:19px}
+fieldset label{display:flex;align-items:center;padding:0 16px;border:2px solid var(--ver);background:#fff;font-weight:600}
+label:has(input[type=checkbox]:checked){background:var(--ver);color:var(--cre)}
+label:has(:focus-visible){outline:3px solid var(--lar);outline-offset:2px}
+form>label{font-weight:600;display:block;margin-bottom:6px}
+input[type=text]{border:2px solid var(--cac);padding:0 14px;background:#fff;font-family:inherit;border-radius:0}
+[data-msg]{margin:18px 0;padding:14px;background:#fff;border-left:6px solid var(--lar);font-size:16px}
+.faq{background:var(--cre)}.faq .rot{color:var(--lar)}.faq h2{font-size:clamp(36px,9vw,58px);margin-bottom:26px}
+details{border-top:2px solid var(--cac)}details:last-of-type{border-bottom:2px solid var(--cac)}
+summary{font-weight:800;font-size:19px;padding:10px 0}details p{padding:0 0 20px;max-width:34em}
+.hor{background:var(--ver);color:var(--cre)}.hor .rot{color:var(--ouro)}.hor h2{font-size:clamp(36px,9vw,58px);margin-bottom:24px}
+.hor ul{list-style:none;padding:0;margin:0 0 28px;max-width:420px}.hor li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #ffffff40}
+.hor address{font-style:normal;margin-bottom:26px}
+footer{background:var(--cac);color:#e9d9c6;padding:30px 0 120px;font-size:14px}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}.fix .bt{width:100%;box-shadow:4px 4px 0 var(--cac)}
+@media(min-width:900px){
+ .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:640px}.hero .ft{order:2}.hero .ft img{height:100%;aspect-ratio:auto}.hero .tx{align-self:center;padding:60px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card:last-child{grid-column:1/-1;flex-direction:row}.grid .card:last-child .ph{flex:1}.grid .card:last-child .tx{flex:1;justify-content:center}.grid .card:last-child img{height:100%}
+ .casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:60px}
+ .gg{grid-template-columns:repeat(2,minmax(0,1fr))}.fix{display:none}
+ form{max-width:720px}fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style></head><body>
+<header class="top"><b>Flôr do Café</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></header>
+<main>
+<section class="hero" style="padding:0"><div class="ft" data-entra="foto"><div class="pic"><img src="img/topo.jpg" alt="Bolo de chocolate com morangos" width="1200" height="800"></div></div>
+<div class="tx"><span class="rot" data-abre="0" style="color:var(--ouro)">Confeitaria · Centro, Fortaleza</span><h1 data-abre="1">Bolos e doces para tomar com café.</h1><p data-abre="2">Bolos na vitrine, docinhos e cafezinho numa casa laranja de porta verde na Rua Rodrigues Júnior.</p>
+<div data-abre="3" data-cta-topo><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></div></section>
+<div class="faixa"><div class="w"><b>4,4</b><span>nota no Google, com 256 avaliações</span></div></div>
+<section class="vit" id="vitrine"><div class="w"><span class="rot">A vitrine</span><h2>O que você encontra</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Valores e o que tem hoje, a casa responde na conversa.</p><div class="grid"><article class="card" data-entra="sobe"><div class="ph"><img src="img/caramelo.jpg" alt="Bolo de caramelo" width="1000" height="800" loading="lazy"></div>
+<div class="tx"><span class="n">01</span><h3>Bolo de caramelo</h3><p>Forma canelada com calda por cima. Pergunte no WhatsApp o tamanho e o valor.</p><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20de%20caramelo.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/chocolate.jpg" alt="Bolo de chocolate" width="1000" height="800" loading="lazy"></div>
+<div class="tx"><span class="n">02</span><h3>Bolo de chocolate</h3><p>Cobertura de chocolate escorrendo sobre o recheio, com morangos por cima.</p><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20de%20chocolate.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/coracao.jpg" alt="Bolo coração" width="1000" height="800" loading="lazy"></div>
+<div class="tx"><span class="n">03</span><h3>Bolo coração</h3><p>Um dos bolos que ficam na vitrine, na forma de coração.</p><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20cora%C3%A7%C3%A3o.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/claro.jpg" alt="Bolo da vitrine" width="1000" height="800" loading="lazy"></div>
+<div class="tx"><span class="n">04</span><h3>Bolo da vitrine</h3><p>Bolo de massa clara, de forma canelada, exposto no balcão.</p><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20da%20vitrine.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="sobe"><div class="ph"><img src="img/doce.jpg" alt="Doce com café" width="1000" height="800" loading="lazy"></div>
+<div class="tx"><span class="n">05</span><h3>Doce com café</h3><p>Docinho de chocolate no prato, para tomar com um café.</p><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Doce.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></div></section>
+<section class="casa"><div class="w g"><div data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Fachada laranja da Flôr do Café com toldo listrado" width="768" height="1024" loading="lazy"></div></div>
+<div><span class="rot">A casa</span><h2>Casa laranja, toldo listrado, porta verde.</h2><p>A Flôr do Café fica no Centro, na Rua Rodrigues Júnior, 1091. A fachada laranja com toldo verde e branco é fácil de achar.</p><p>Por dentro, o balcão com a vitrine de bolos e a mesinha para o café.</p><a data-btn class="bt" href="https://maps.google.com/?cid=11671179000901098343" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Um bolo na vitrine, um café na xícara e uma casa laranja no Centro esperando por você.</p></div></section>
+<section class="gal"><div class="w"><span class="rot">Por dentro e por fora</span><h2>Um passeio pela casa</h2><div class="gg">
+<figure data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Balcão e letreiro iluminado" width="800" height="900" loading="lazy"></div></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Xícara de café na mesa" width="1000" height="700" loading="lazy"></div></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/noite.jpg" alt="Letreiro aceso ao entardecer" width="700" height="570" loading="lazy"></div></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/mesas.jpg" alt="Mesas e cadeiras de madeira" width="1200" height="480" loading="lazy"></div></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><h2>Monte o seu pedido</h2><p>Marque o que quer. A mensagem se escreve sozinha e vai para o WhatsApp da casa.</p>
+<form data-pedido="5585996796464" data-oi="Oi, Flôr do Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo de caramelo" checked>Bolo de caramelo</label><label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label><label><input type="checkbox" value="bolo coração">Bolo coração</label><label><input type="checkbox" value="doce">Doce</label><label><input type="checkbox" value="café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Flôr do Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt ver" href="https://wa.me/5585996796464" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="faq"><div class="w"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o seu pedido" ou toque em "Pedir" em qualquer bolo. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores mudam por tamanho e item. Pergunte no WhatsApp que a casa responde.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp se a entrega chega até você.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 8h às 18h30. Sábado, das 8h às 17h. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Rua Rodrigues Júnior, 1091, Centro, Fortaleza. Procure a casa laranja com toldo listrado.</p></details>
+<details><summary>O que tem hoje na vitrine?</summary><p>Varia de dia para dia. Pergunte no WhatsApp antes de ir.</p></details></div></section>
+<section class="hor"><div class="w"><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2><ul><li><span>Segunda a sexta</span><b>8h às 18h30</b></li><li><span>Sábado</span><b>8h às 17h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+<address>Rua Rodrigues Júnior, 1091<br>Centro, Fortaleza - CE<br>(85) 99679-6464</address>
+<a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+</main>
+<footer><div class="w">Flôr do Café Confeitaria · Rua Rodrigues Júnior, 1091, Centro, Fortaleza</div></footer>
+<div class="fix" id="fix"><a data-btn class="bt" href="https://wa.me/5585996796464?text=Oi%2C%20Fl%C3%B4r%20do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fix');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
